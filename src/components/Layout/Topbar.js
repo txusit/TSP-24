@@ -162,13 +162,11 @@ class Topbar extends Component {
               return (
                 <div className="buy-button">
                   <Link
-                    to="/external-apply-form"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    to="/page-contact"
                     id="applyButton"
                     className="btn btn-primary"
                   >
-                    Register
+                    Contact Us
                   </Link>
                 </div>
               );

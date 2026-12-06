@@ -5,7 +5,6 @@ import React, { Component } from 'react';
 import Section from './section';
 import About from './About';
 import Speakers from './Speakers';
-import Schedule from './Schedule';
 
 class Index extends Component {
   componentDidMount = async () => {
@@ -43,9 +42,6 @@ class Index extends Component {
 
         {/* Speakers */}
         <Speakers />
-
-        {/* Schedule */}
-        <Schedule />
       </React.Fragment>
     );
   }

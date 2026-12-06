@@ -2,45 +2,7 @@ import React, { Component } from 'react';
 import { Link } from 'react-router-dom';
 import { Container, Row, Col } from 'reactstrap';
 
-// import { Parallax } from "react-parallax";
-
-//CountDown
-import Countdown from 'react-countdown-now';
-
 import bgImage from '../../assets/images/event/banner2026.png';
-
-// Random component
-const Completionist = () => <span>You are good to go!</span>;
-
-// Renderer callback with condition
-const renderer = ({ days, hours, minutes, seconds, completed }) => {
-  if (completed) {
-    // Render a complete state
-    return <Completionist />;
-  } else {
-    // Render a countdown
-    return (
-      <React.Fragment>
-        <div className="count-down">
-          <span className="count-number">{days}</span>
-          <span className="count-head position-relative d-block">Days</span>
-        </div>
-        <div className="count-down">
-          <span className="count-number">{hours}</span>
-          <span className="count-head position-relative d-block">Hours</span>
-        </div>{' '}
-        <div className="count-down">
-          <span className="count-number">{minutes}</span>
-          <span className="count-head position-relative d-block">Minutes</span>
-        </div>{' '}
-        <div className="count-down">
-          <span className="count-number">{seconds}</span>
-          <span className="count-head position-relative d-block">Seconds</span>
-        </div>
-      </React.Fragment>
-    );
-  }
-};
 
 class Section extends Component {
   render() {
@@ -66,34 +28,17 @@ class Section extends Component {
                     Texas Stock Pitch
                   </h1>
                   <p className="para-desc title-dark mx-auto text-light">
-                    10:30 am CST
+                    USIT's annual stock pitch competition is returning soon.
                     <br />
-                    February 21st, 2026
+                    Dates and applications will be announced here.
                   </p>
-
-                  <Row>
-                    <Col md="12" className="text-center">
-                      <div id="eventdown">
-                        <Countdown
-                          date={
-                            Date.now() +
-                            Math.abs(new Date('2026/02/21 10:30') - Date.now())
-                          }
-                          renderer={renderer}
-                        />
-                      </div>
-                    </Col>
-                  </Row>
 
                   <div className="mt-4 pt-2">
                     <Link
-                      to={{
-                        pathname: '/external-apply-form',
-                      }}
-                      target="_blank"
+                      to="/page-contact"
                       className="btn btn-success mt-2 me-2"
                     >
-                       Apply Now
+                      Get in Touch
                     </Link>
                   </div>
                 </div>
@@ -101,15 +46,6 @@ class Section extends Component {
             </Row>
           </Container>
         </section>
-        {/* <div className="position-relative">
-          <div className="shape overflow-hidden text-footer">
-            <div className="text-center bg-white p-4">
-              <h5 className="text-dark mb-0">
-                Competition Date : Feburary 19th, 2023
-              </h5>
-            </div>
-          </div>
-        </div> */}
         <div className="position-relative">
           <div className="shape overflow-hidden text-white">
             <svg
@@ -124,7 +60,6 @@ class Section extends Component {
             </svg>
           </div>
         </div>
-        {/* </Parallax> */}
       </React.Fragment>
     );
   }
